@@ -1,7 +1,6 @@
 # 📈 Quant-Harness：基于 LangGraph 的多智能体量化投研系统
 
-> **🔗 在线演示 (Live Demo)**：[点击这里直接体验运行效果](https://quant-harness-kdza2k6d9nr2alqf6geo6d.streamlit.app)
-> *(注：AI 深度决策需调用大模型接口，建议在左侧输入代码后点击"召开投资委员会"体验)*
+> **🖥️ 界面与运行说明**：本项目依赖本地 SQLite 历史行情库与个人大模型 API Key，为避免泄露密钥及免费实例休眠/缺库报错，暂不托管常驻在线演示；完整界面与终端实测效果见下方截图，或按文档通过 Python / Docker 一键本地启动。
 
 <p align="left">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
